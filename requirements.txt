@@ -1,0 +1,9 @@
+Django>=5.0,<6.0
+jupyter
+langchain-openai
+langchain-ollama
+langchain-groq
+langgraph
+langgraph-supervisor
+python-decouple
+permit
